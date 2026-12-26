@@ -1,0 +1,14 @@
+{
+  "name": "hepi-daily",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hepi Daily — nhật ký cá nhân theo ngày.",
+  "engines": {"node": ">=24"},
+  "scripts": {
+    "setup": "npm --prefix client ci",
+    "dev": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "test": "npm --prefix client run test",
+    "start": "npm --prefix client run preview"
+  }
+}
