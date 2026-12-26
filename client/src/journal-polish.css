@@ -1,0 +1,139 @@
+/* Journal-first UI. Same operations, data, calendar and app style IDs.
+   Page typography, date index, mood labels and local palette only. */
+:root[data-app-style] .recent-heading{display:grid;grid-template-columns:minmax(0,1fr);justify-content:stretch;gap:12px;align-items:stretch;margin-bottom:20px}
+:root[data-app-style] .recent-heading h1{margin:0;font-size:clamp(1.85rem,5vw,2.45rem)}
+.today-journal{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:16px;padding:18px;position:relative;min-width:0}
+.today-journal-date{display:grid;gap:3px;text-align:center;padding:5px 16px 5px 4px;border-right:1px solid var(--line-strong);color:var(--accent);min-width:86px}
+.today-journal-date strong{font-size:3.3rem;line-height:1;font-weight:650;letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+.today-journal-date span{font-size:.79rem;font-weight:650;text-transform:capitalize}
+.today-journal-copy{min-width:0}
+.today-journal-kicker{font-size:.78rem;color:var(--muted);font-weight:650;line-height:1.4;text-transform:capitalize}
+.today-journal-copy h2{font-size:clamp(1.35rem,4vw,1.75rem);margin:3px 0 5px;line-height:1.18;letter-spacing:-.025em}
+.today-journal-copy p{font-size:.9rem;line-height:1.5;margin:0;color:var(--muted)}
+.today-journal-mood{display:inline-flex;align-items:center;gap:6px;font-size:.86rem;font-weight:650;color:var(--ink)}
+.today-journal-mood svg{flex:none}
+.today-journal .primary{min-width:150px;min-height:46px;justify-content:center}
+.journal-toolbar{display:grid;gap:8px;padding:10px;background:var(--paper);border:1px solid var(--line);border-radius:12px;min-width:0}
+.journal-toolbar .recent-tools{margin:0}
+.journal-toolbar .filter-row{margin:0;background:var(--surface-soft)}
+.journal-toolbar .sort-control select{min-height:44px}
+.journal-list-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:23px 0 11px}
+.journal-list-heading h2{font-size:1.23rem;line-height:1.22;margin:0}
+.journal-list-heading .result-count{margin:0;font-size:.82rem;white-space:nowrap;color:var(--muted)}
+:root[data-app-style] .entry-list{gap:13px}
+:root[data-app-style] .entry-card{grid-template-columns:64px minmax(0,1fr);align-items:start;gap:15px;padding:15px;min-height:140px;overflow:hidden}
+:root[data-app-style] .entry-date{min-height:80px;align-self:start;padding:6px 8px 8px 0}
+:root[data-app-style] .entry-date strong{font-size:2rem;line-height:1.08}
+:root[data-app-style] .entry-date span{font-size:.75rem;line-height:1.4}
+:root[data-app-style] .entry-date .entry-weekday{font-size:.75rem!important}
+.entry-meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:5px 10px;margin:0 0 6px;font-size:.74rem;color:var(--muted);min-width:0;line-height:1.35}
+.entry-meta time{display:none}
+.entry-mood-label{display:inline-flex;align-items:center;gap:5px;font-weight:650;white-space:normal;color:var(--ink);min-height:23px}
+.entry-mood-label svg{flex:none}
+:root[data-app-style] .entry-copy>strong{font-size:1.18rem;line-height:1.25;font-weight:700;letter-spacing:-.015em}
+:root[data-app-style] .entry-copy p{white-space:normal;overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;line-height:1.55;font-size:.92rem;margin:7px 0 10px;overflow-wrap:anywhere;color:var(--muted)}
+.entry-tail{display:flex;align-items:center;flex-wrap:wrap;gap:7px;min-width:0;min-height:20px}
+.entry-tail .mini-labels{margin:0;max-width:100%;min-width:0}
+.entry-tail .mini-labels span{font-size:.74rem;white-space:normal;max-width:100%;overflow-wrap:anywhere}
+.entry-photo-count{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;font-size:.73rem;color:var(--muted)}
+.entry-open-icon{margin-left:auto;color:var(--accent);display:inline-flex;align-items:center}
+.editor-date-block{min-width:0}
+.editor-date-label{font-size:.77rem;line-height:1.4;color:var(--muted);margin:0 0 4px;text-transform:capitalize;font-weight:600;overflow-wrap:anywhere}
+:root[data-app-style] .editor-head h2{font-size:1.35rem;line-height:1.2}
+:root[data-app-style] .editor .title-input{font-size:clamp(1.45rem,5vw,1.8rem);letter-spacing:-.02em;line-height:1.35}
+:root[data-app-style] .editor .body-input{font-size:1.035rem;max-width:75ch}
+:root[data-app-style] .mood-section h3,:root[data-app-style] .editor-extras h3{font-size:1.04rem}
+:root[data-app-style] .calendar-selection .editor-head{align-items:flex-start}
+:root[data-app-style] .calendar-head .month-picker-button{text-transform:capitalize}
+:root[data-app-style] .calendar .calendar-day{font-size:.94rem}
+:root[data-app-style] .stats-metric>strong{font-size:clamp(2rem,6vw,2.6rem)}
+:root[data-app-style] .gallery-month h2{font-size:1.12rem}
+:root[data-app-style] .gallery-photo-date{font-size:.8rem}
+/* Sketch: open ruled notebook, pencil date index and margin, no repeated card
+   decoration. The two-line rule follows the title/content rather than UI. */
+:root[data-app-style=sketch] .today-journal{padding:19px;background:var(--paper);border-radius:14px 10px 16px 12px;box-shadow:0 3px 0 color-mix(in srgb,var(--line-strong) 22%,transparent)}
+:root[data-app-style=sketch] .today-journal-date{border-right:1px dashed var(--line-strong);font-family:Georgia,serif;font-style:italic}
+:root[data-app-style=sketch] .today-journal-copy h2,:root[data-app-style=sketch] .journal-list-heading h2{font-family:Georgia,serif;font-style:italic}
+:root[data-app-style=sketch] .journal-toolbar{border-style:dashed;border-radius:10px 8px 12px 9px}
+:root[data-app-style=sketch] .entry-list{gap:0;border:1px solid var(--line-strong);border-radius:10px 8px 13px 9px;background:var(--paper);box-shadow:0 3px 0 color-mix(in srgb,var(--line-strong) 20%,transparent);padding:0 12px}
+:root[data-app-style=sketch] .entry-card{border:0;border-bottom:1px dashed var(--line-strong);border-radius:0;background:transparent;box-shadow:none;padding:14px 0;grid-template-columns:54px minmax(0,1fr);gap:13px}
+:root[data-app-style=sketch] .entry-card:last-child{border-bottom:0}
+:root[data-app-style=sketch] .entry-card:hover{background:color-mix(in srgb,var(--tint) 30%,transparent)}
+:root[data-app-style=sketch] .entry-copy>strong{font-family:Georgia,serif;font-weight:650;font-size:1.24rem}
+:root[data-app-style=sketch] .entry-copy p{line-height:1.68;background:repeating-linear-gradient(transparent 0,transparent calc(1.68em - 1px),color-mix(in srgb,var(--line) 72%,transparent) calc(1.68em - 1px),color-mix(in srgb,var(--line) 72%,transparent) 1.68em)}
+:root[data-app-style=sketch] .entry-date{border-right-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+:root[data-app-style=sketch] .calendar{border-radius:12px 9px 15px 10px;box-shadow:0 3px 0 color-mix(in srgb,var(--line-strong) 22%,transparent)}
+/* Washi: taped paper date labels and layered page slips. */
+:root[data-app-style=washi] .today-journal{margin-top:3px;border-radius:15px 12px 19px 15px;box-shadow:3px 4px 0 color-mix(in srgb,var(--line-strong) 27%,transparent),6px 7px 0 color-mix(in srgb,var(--tint) 65%,transparent)}
+:root[data-app-style=washi] .today-journal::before{content:"";position:absolute;top:-5px;left:22px;width:72px;height:15px;background:repeating-linear-gradient(135deg,transparent 0 5px,color-mix(in srgb,var(--paper) 30%,transparent) 5px 9px),var(--washi-tape);transform:rotate(-4deg);pointer-events:none}
+:root[data-app-style=washi] .today-journal-date{border:1px solid var(--line);border-radius:5px 10px 6px 9px;background:var(--surface-soft);font-family:Georgia,serif;padding:11px 9px}
+:root[data-app-style=washi] .journal-toolbar{border-radius:16px 13px 20px 15px}
+:root[data-app-style=washi] .entry-card{padding:17px 15px 14px;grid-template-columns:62px minmax(0,1fr);gap:13px}
+:root[data-app-style=washi] .entry-card::before{content:"";width:41px;height:13px;position:absolute;top:0;left:22px;background:repeating-linear-gradient(135deg,var(--washi-tape) 0 5px,color-mix(in srgb,var(--washi-tape) 45%,var(--paper)) 5px 8px);transform:rotate(-3deg);pointer-events:none;opacity:.78}
+:root[data-app-style=washi] .entry-card:nth-child(2n)::before{left:auto;right:25px;transform:rotate(3deg)}
+:root[data-app-style=washi] .entry-date{padding:8px 3px;border-radius:4px 10px 5px 8px}
+:root[data-app-style=washi] .entry-copy>strong{font-family:Georgia,serif;font-size:1.27rem}
+:root[data-app-style=washi] .calendar{box-shadow:3px 4px 0 color-mix(in srgb,var(--line-strong) 22%,transparent)}
+/* Bento: date block and editorial card modules. */
+:root[data-app-style=bento] .today-journal{background:color-mix(in srgb,var(--bento-yellow) 48%,var(--paper));border-radius:24px;gap:14px;padding:14px}
+:root[data-app-style=bento] .today-journal-date{border:0;background:color-mix(in srgb,var(--bento-blue) 75%,var(--paper));border-radius:16px;padding:12px;color:var(--ink)}
+:root[data-app-style=bento] .today-journal-copy h2{font-weight:800}
+:root[data-app-style=bento] .journal-toolbar{border-radius:19px;background:color-mix(in srgb,var(--bento-blue) 28%,var(--paper))}
+:root[data-app-style=bento] .entry-card{grid-template-columns:1fr;gap:10px;padding:13px;min-height:168px;border-radius:21px;background:color-mix(in srgb,var(--bento-blue) 24%,var(--paper))}
+:root[data-app-style=bento] .entry-card:nth-child(3n+2){background:color-mix(in srgb,var(--bento-yellow) 26%,var(--paper))}
+:root[data-app-style=bento] .entry-card:nth-child(3n+3){background:color-mix(in srgb,var(--bento-violet) 22%,var(--paper))}
+:root[data-app-style=bento] .entry-card .entry-date{display:none}
+:root[data-app-style=bento] .entry-meta time{display:block;font-size:.8rem;text-transform:capitalize;font-weight:650;color:var(--muted)}
+:root[data-app-style=bento] .entry-copy>strong{font-size:1.25rem;font-weight:760}
+:root[data-app-style=bento] .entry-meta{padding-bottom:7px;border-bottom:1px solid var(--line)}
+:root[data-app-style=bento] .entry-tail .mini-labels span{background:var(--paper)}
+:root[data-app-style=bento] .entry-open-icon{width:30px;height:30px;border-radius:10px;background:var(--paper);justify-content:center}
+@media(min-width:820px){:root[data-app-style=bento] .entry-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Origami: angular folds in hero and cards, date as a geometric tab. */
+:root[data-app-style=origami] .today-journal{border-radius:3px;background:linear-gradient(128deg,var(--tint) 0 23%,var(--paper) 23.2%);padding:18px}
+:root[data-app-style=origami] .today-journal::after{content:"";position:absolute;right:-1px;top:-1px;width:24px;height:24px;background:linear-gradient(45deg,var(--fold-color) 0 46%,var(--fold-seam) 47% 51%,var(--bg) 52%);pointer-events:none}
+:root[data-app-style=origami] .today-journal-date{border:0;color:var(--ink);padding:10px 9px}
+:root[data-app-style=origami] .journal-toolbar{border-radius:3px}
+:root[data-app-style=origami] .entry-card{grid-template-columns:1fr;gap:6px;padding:0;min-height:156px;border-radius:3px}
+:root[data-app-style=origami] .entry-card .entry-date{display:none}
+:root[data-app-style=origami] .entry-copy{padding:13px 15px 15px}
+:root[data-app-style=origami] .entry-meta{padding:6px 10px;margin:0 0 11px;background:var(--tint);border-left:3px solid var(--accent);clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}
+:root[data-app-style=origami] .entry-meta time{display:block;text-transform:capitalize;font-size:.8rem;font-weight:650;color:var(--ink)}
+:root[data-app-style=origami] .entry-copy>strong{font-size:1.23rem}
+:root[data-app-style=origami] .entry-card::after{width:21px;height:21px}
+:root[data-app-style=origami] .entry-open-icon{background:var(--tint);width:30px;height:30px;justify-content:center;clip-path:polygon(0 0,80% 0,100% 20%,100% 100%,0 100%)}
+@media(max-width:760px){
+ :root[data-app-style] .recent-heading{gap:11px;margin-bottom:17px}
+ .today-journal{grid-template-columns:69px minmax(0,1fr);gap:11px 13px;padding:13px}
+ .today-journal-date{min-width:0;padding:7px 9px 7px 0}
+ .today-journal-date strong{font-size:2.7rem}
+ .today-journal-date span{font-size:.74rem}
+ .today-journal .primary{grid-column:1/-1;min-width:0;width:100%;font-size:.91rem!important;line-height:1.3}
+ .journal-toolbar{padding:8px;gap:6px}
+ .journal-toolbar .journal-tools{gap:6px}
+ .journal-toolbar .recent-tools{gap:6px}
+ .journal-toolbar .sort-control>span{display:none}
+ .journal-list-heading{margin:20px 0 10px}
+ :root[data-app-style] .entry-card{grid-template-columns:53px minmax(0,1fr);padding:14px 12px;gap:11px}
+ :root[data-app-style] .entry-date strong{font-size:1.75rem}
+ :root[data-app-style] .entry-date{padding:4px 6px 6px 0}
+ :root[data-app-style] .entry-copy p{-webkit-line-clamp:3}
+ :root[data-app-style=sketch] .today-journal,:root[data-app-style=origami] .today-journal{padding:13px}
+ :root[data-app-style=sketch] .entry-list{padding-inline:10px}
+ :root[data-app-style=sketch] .entry-card{grid-template-columns:49px minmax(0,1fr);padding:14px 0;gap:10px}
+ :root[data-app-style=washi] .entry-card{grid-template-columns:50px minmax(0,1fr);padding:16px 12px 14px;gap:10px}
+ :root[data-app-style=washi] .entry-date,:root[data-app-style=washi] .today-journal-date{padding:7px 3px}
+ :root[data-app-style=bento] .today-journal-date{padding:9px 5px}
+ :root[data-app-style=bento] .entry-card,:root[data-app-style=origami] .entry-card{grid-template-columns:1fr}
+ :root[data-app-style=origami] .entry-card{padding:0}
+ .editor-date-label{font-size:.73rem}
+}
+@media(max-width:350px){
+ .today-journal{grid-template-columns:64px minmax(0,1fr);gap:9px}
+ .today-journal-copy h2{font-size:1.23rem}
+ .today-journal-kicker{font-size:.74rem}
+ .entry-meta{font-size:.72rem}
+ :root[data-app-style] .entry-copy>strong{font-size:1.12rem}
+ :root[data-app-style] .entry-copy p{font-size:.89rem}
+ :root[data-app-style=bento] .entry-meta time,:root[data-app-style=origami] .entry-meta time{font-size:.73rem}
+}
