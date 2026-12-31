@@ -803,3 +803,72 @@
   :root[data-app-style] .calendar-head .icon-button {width:44px}
   :root[data-app-style] .app-style-choices {gap:8px}
 }
+
+/* A chosen primary colour must drive the whole workspace, not only the base
+   tokens. Default theme samples stay colourful; selected palettes replace all
+   decorative hues with tonal variants. Mood faces and user images are semantic
+   content and deliberately not recoloured. */
+:root[data-app-style] .brand {
+  color:var(--accent);
+}
+:root[data-app-style] .brand strong,
+:root[data-app-style] .brand strong em {
+  color:var(--accent);
+}
+:root[data-app-palette="custom"][data-app-style] {
+  /* Theme-specific shadows previously kept their default hue. */
+  --shadow:0 3px 0 color-mix(in srgb,var(--ink) 12%,transparent),
+           0 10px 24px color-mix(in srgb,var(--ink) 8%,transparent);
+  --pencil-line:color-mix(in srgb,var(--accent) 62%,var(--surface));
+  --pencil-margin:color-mix(in srgb,var(--accent) 36%,var(--surface));
+  --washi-tape:color-mix(in srgb,var(--accent-soft) 72%,var(--accent));
+  --washi-edge:var(--line-strong);
+  /* Keep Bento blocks differentiated by intensity, not unrelated hues. */
+  --bento-yellow:color-mix(in srgb,var(--surface) 60%,var(--accent-soft));
+  --bento-blue:color-mix(in srgb,var(--surface-soft) 65%,var(--accent-soft));
+  --bento-violet:color-mix(in srgb,var(--surface) 24%,var(--accent-soft));
+  --bento-coral:var(--accent-soft);
+  --fold-color:color-mix(in srgb,var(--accent-soft) 65%,var(--accent));
+  --fold-seam:var(--line-strong);
+  --fold-tint:var(--accent-soft);
+  --fold-rose:color-mix(in srgb,var(--surface-soft) 50%,var(--accent-soft));
+}
+/* Preview the currently chosen palette in every style. Shape, texture and
+   layout still distinguish the four choices. Restore each original palette
+   when the user selects Mặc định theo phong cách. */
+:root[data-app-palette="custom"] .app-style-preview {
+  --preview-bg:var(--bg);
+  --preview-nav:var(--surface-soft);
+  --preview-paper:var(--surface);
+  --preview-accent:var(--accent);
+  --preview-line:var(--line-strong);
+}
+:root[data-app-palette="custom"] .app-style-preview[data-preview-style="washi"] {
+  --preview-nav:var(--accent-soft);
+}
+:root[data-app-palette="custom"] .app-style-preview[data-preview-style="bento"] {
+  --preview-nav:var(--bento-coral);
+  background:linear-gradient(0deg,var(--bento-blue) 0 33%,var(--bento-yellow) 33% 66%,var(--bento-violet) 66% 100%);
+}
+:root[data-app-palette="custom"] .app-style-preview[data-preview-style="origami"]::before {
+  background:linear-gradient(135deg,var(--fold-rose) 0 42%,var(--fold-tint) 43% 75%,var(--fold-color) 76%);
+}
+
+/* Account identity was a low-contrast tint without a boundary on some
+   light styles. Use the same accessible filled token pair as primary
+   actions, independent of the surface behind it. */
+:root[data-app-style] .account-avatar {
+  background:var(--accent);
+  color:var(--accent-ink);
+  border:1px solid var(--accent-strong);
+  box-shadow:0 1px 2px color-mix(in srgb,var(--ink) 12%,transparent);
+}
+:root[data-app-style] .mobile-account[aria-current="page"],
+:root[data-app-style] .account-button[aria-current="page"] .account-avatar {
+  outline:2px solid var(--accent);
+  outline-offset:2px;
+}
+:root[data-app-style] .mobile-account:focus-visible {
+  outline:3px solid var(--accent);
+  outline-offset:3px;
+}
